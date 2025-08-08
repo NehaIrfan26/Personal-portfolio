@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Portfolio</title>
+  <!-- font awesome link -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <!-- css link -->
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+  <!-- navbar -->
+  <nav class="navbar">
+    <div class="nav-container">
+      <div class="logo"><span>NEHA</span></div>
+      <ul class="nav-links">
+        <li><a href="javascript:void(0)" onclick="scrollToHome()">Home</a></li>
+        <li><a href="javascript:void(0)" onclick="scrollToAbout()">About</a></li>
+        <li><a href="javascript:void(0)" onclick="scrollToEducation()">Education</a></li>
+        <li><a href="javascript:void(0)" onclick="scrollToProjects()">Projects</a></li>
+        <li><a href="javascript:void(0)" onclick="scrollToContact()">Contact</a></li>
+      </ul>
+      <div class="hamburger" onclick="showMenu()"><i class="fas fa-bars"></i></div>
+    </div>
+
+    <div class="mobile-menu hidden">
+      <div class="cancel" onclick="closeMenu()"><i class="fas fa-times"></i></div>
+      <a href="#home" onclick="scrollToHome(); closeMenu()">Home</a>
+      <a href="#about" onclick="scrollToAbout(); closeMenu()">About</a>
+      <a href="#education" onclick="scrollToEducation();closeMenu()">Education</a>
+      <a href="#projects" onclick="scrollToProjects();closeMenu()">Projects</a>
+      <a href="#contact" onclick="scrollToContact();closeMenu()">Contact</a>
+    </div>
+  </nav>
+
+
+  <!-- hero section -->
+  <section id="home">
+    <div class="lefttext">
+      <div class="textdiv">
+        <span class="span-tag">Hi!!!</span>
+        <h1 id="name">I'am Neha Irfan</h1>
+        <p id="txt">A passionate Front-End Developer with a strong foundation in web technologies. I specialize in
+          building responsive and user-friendly web interfaces using HTML, CSS, Bootstrap and JavaScript.</p>
+      </div>
+    </div>
+    <div class="rightpicture">
+      <div class="imgdiv">
+        <img src="image/neha.jpeg" />
+      </div>
+    </div>
+  </section>
+
+
+
+  <!-- about me section -->
+  <section id="about" class="aboutme">
+    <div class="heading">
+      <h1>ABOUT ME</h1>
+
+    </div>
+
+    <div class="aboutme-text">
+      <p class="aboutme-para">
+        I am a Software Engineering student currently exploring the world of front-end
+        development. I am continuously learning and building skills in HTML, CSS, JavaScript, and Bootstrap
+        and have started working with React for Single page application.<br><br>
+        I have a creative edge and enjoy working with design tools like Canva, along with being proficient in
+        documentation tools like MS Word. I’ve also explored deployment using platforms such as Vercel, and I have a
+        foundational understanding of Python programming.
+      </p>
+
+      <div class="skills-section">
+        <div class="skills-group">
+          <h2 onclick = "toggleSkills('technical-skills')">Technical Skills</h2>
+          <div class="skills hidden-skills" id="technical-skills">
+            <button>HTML</button>
+            <button>CSS</button>
+            <button>JavaScript</button>
+            <button>Bootstrap</button>
+            <button>Python</button>
+          </div>
+        </div>
+
+        <div class="skills-group">
+          <h2 onclick = "toggleSkills('soft-skills')">Soft Skills</h2>
+          <div class="skills hidden-skills" id="soft-skills">
+            <button>Canva</button>
+            <button>MS Office</button>
+            <button>Communication</button>
+            <button>GitHub</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- eductaion section -->
+  <section id="education" class="Education">
+    <div class="heading">
+      <h1>EDUCATION</h1>
+
+      <div id="horizontal-text">
+        <h1>2019-2025</h1>
+      </div>
+    </div>
+    <div class="education-text">
+      <p class="education-para">
+      <h2 class="education-para-h">Karachi Public School</h2>
+      Matriculation in Computer Science — 2019<br>
+      <h2 class="education-para-h">SRE Majeed College</h2>
+      Intermediate in Computer Science — 2021<br>
+      <h2 class="education-para-h">Iqra University</h2>
+      Bachelor’s in Software Engineering — 2022–2025 (In Progress)
+      </p>
+  </section>
+
+
+  <!-- projects section -->
+  <section id="projects" class="project">
+    <div class="heading">
+      <h1>PROJECTS</h1>
+
+    </div>
+    <div class="project-text">
+      <p class="project-para">
+        Final Year Project — LLM-Based University Assistant
+        An AI-powered assistant designed to help students and teachers with university-related queries like class
+        schedules, faculty information, and exam details. This system leverages pre-trained LLMs and uses
+        Retrieval-Augmented Generation (RAG) techniques to provide accurate and real-time answers.
+        Goals: Reduce administrative workload and offer a centralized platform for students to access essential
+        information.
+      <h2 id="other">Other Projects:</h2>
+      <h3>Tic Tac Toe Game –</h3> A simple and interactive browser-based game.<br>
+      <h3>Quiz App – </h3>A responsive web quiz application with score tracking.<br>
+      <h3>Calculator –</h3> A basic web calculator using HTML, CSS, and JavaScript.
+      </p>
+      <h1 class="experience">Experience</h1>
+      <p class="experience-para">
+        <b>Front-End Development Intern – Phenix LLC (3 Months)</b>
+        Contributed to the design and development of user interfaces using HTML, CSS, and JavaScript. Worked on
+        improving website layout, responsiveness, and interactivity in real-world web projects.
+      </p>
+
+    </div>
+  </section>
+
+
+
+  <!-- contact section  -->
+  <section id="contact" class="contact">
+    <div class="heading">
+      <h1>GET IN TOUCH</h1>
+
+      <span class="span-tag2">Lets Work Togther</span>
+    </div>
+    <div class="contact-text">
+      <div class="contact-para">
+        <i class="fa-solid fa-envelope inbox"></i>
+        <i class="fa-brands fa-linkedin linkedin"></i>
+      </div>
+
+      <div class="contact-para2">
+        <div class="email-div">
+          <p>nehairfan@gmail.com</p>
+        </div>
+        <div class="linkedin-div"><a href="https://www.linkedin.com/in/neha-irfan-340b72313/">LinkedIn</a></div>
+      </div>
+
+
+    </div>
+ 
+
+
+  </section>
+  <footer class="footer">
+  <p>&copy; 2025 Neha Irfan. All rights reserved.</p>
+</footer>
+
+  <script src="app.js"></script>
+</body>
+
+</html>
